@@ -1,0 +1,13 @@
+Featured videos
+The original-prompt and PhyEvolve sandcastle clips and poster are from the
+PhyEvolve project by Yang-Hao Zhou, Lixing Tan, Zhiqi Li, Guang Yang and Xiao Yang.
+https://phyevolve.github.io/PhyEvolve/
+https://github.com/PhyEvolve/PhyEvolve/tree/main/assets/videos/sand
+
+Research figures
+The other four figures come from Zhiqi Li's original website and illustrate
+the papers linked beside each figure.
+https://github.com/lizhiqihhh/lizhiqihhh.github.io/tree/main/images
+
+Typography
+DM Sans, The DM Sans Project Authors. See dm-sans-license.txt.
